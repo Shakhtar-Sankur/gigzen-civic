@@ -1,0 +1,34 @@
+/* Gigzen Civic theme: public sector. Paper white, deep teal and saffron,
+   Fraunces serif headings with Source Sans 3 text. Loaded after gz.css.
+   Contrast (measured): teal-ink #0F5F58 on paper 7.2:1 · white on teal
+   #0F766E 5.5:1 · saffron #F4B740 on #0D3B36 6.9:1 · #D5E4E1 on #0D3B36
+   9.4:1 · label #8A5A00 on paper 5.7:1 · step numbers #0F766E on #F3EFE5
+   4.8:1 (display size only). */
+:root{
+  --navy:#0D3B36; --navy-2:#134E47; --deep:#082925;
+  --indigo:#0F766E; --indigo-ink:#0F5F58; --cyan:#F4B740;
+  --ink:#13211F; --body:#3B4745; --muted:#5A6664;
+  --line:#E2DED3; --mist:#F3EFE5; --on-navy:#D5E4E1;
+  --display:'Fraunces',Georgia,'Times New Roman',serif;
+  --sans:'Source Sans 3',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+body{background:#FCFBF7;font-size:18px}
+h1,h2,h3{font-weight:600;letter-spacing:-.015em;line-height:1.08}
+h1{font-variation-settings:"opsz" 144}
+.eyebrow{font-family:var(--sans);font-weight:700;letter-spacing:.16em}
+.eyebrow::before{height:3px}
+.btn{font-family:var(--sans);font-weight:700;font-size:16px}
+.btn-primary:hover{background:#0B5E58}
+.hero-media::after{background:linear-gradient(90deg,rgba(8,41,37,.95) 0%,rgba(8,41,37,.82) 40%,rgba(8,41,37,.35) 78%,rgba(8,41,37,.2) 100%),
+  linear-gradient(0deg,rgba(8,41,37,.9) 0%,transparent 40%)}
+.bgvid::after{background:linear-gradient(90deg,rgba(8,41,37,.95) 0%,rgba(8,41,37,.86) 45%,rgba(8,41,37,.6) 100%)}
+.tools{border-top:3px double var(--ink)}
+.tool{background:#FCFBF7}
+.tool:hover{background:#F6F2E8}
+.tool .label{color:#8A5A00}
+.note{background:#FFF8E6;border-left-color:#F4B740}
+.steps .n{font-family:var(--display);font-weight:600;-webkit-text-stroke:0;color:#0F766E}
+.mist .steps .n{color:#0F766E}
+.groupbar a[aria-current]{color:#F4B740}
+.brand .unit{color:#F4B740}
+footer{background:#082925}
