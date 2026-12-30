@@ -32,3 +32,8 @@ h1{font-variation-settings:"opsz" 144}
 .groupbar a[aria-current]{color:#F4B740}
 .brand .unit{color:#F4B740}
 footer{background:#082925}
+
+/* portfolio groups */
+.grouph{font-size:clamp(24px,2.4vw,32px);font-weight:700;margin:0 0 20px}
+.tools+.grouph{margin-top:clamp(48px,6vw,84px)}
+@media(min-width:641px){.tools.two{grid-template-columns:1fr 1fr}}
